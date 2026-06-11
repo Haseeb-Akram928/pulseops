@@ -1,0 +1,25 @@
+{
+  "name": "@pulseops/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/main.ts",
+    "lint": "echo \"No worker lint rules yet\"",
+    "start": "node dist/main.js",
+    "test": "echo \"No worker tests yet\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pulseops/config": "workspace:*",
+    "@pulseops/shared": "workspace:*",
+    "bullmq": "latest",
+    "ioredis": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}

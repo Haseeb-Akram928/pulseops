@@ -1,0 +1,25 @@
+{
+  "name": "@pulseops/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "prisma generate",
+    "dev": "prisma studio",
+    "generate": "prisma generate",
+    "lint": "echo \"No db lint rules yet\"",
+    "migrate": "prisma migrate dev",
+    "studio": "prisma studio",
+    "test": "echo \"No db tests yet\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@prisma/client": "latest"
+  },
+  "devDependencies": {
+    "prisma": "latest",
+    "typescript": "latest"
+  }
+}
