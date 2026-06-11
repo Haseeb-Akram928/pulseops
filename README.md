@@ -102,7 +102,12 @@ This repository currently contains the foundation:
 - CI workflow
 - Project docs and AI agent guide
 
+## Future sessions
+
+To continue this project in a new Codex session without re-explaining everything, use:
+
+[docs/SESSION_HANDOFF.md](docs/SESSION_HANDOFF.md)
+
 ## License
 
 MIT
-
